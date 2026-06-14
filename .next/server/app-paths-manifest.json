@@ -1,0 +1,10 @@
+{
+  "/(public)/placement/page": "app/(public)/placement/page.js",
+  "/(public)/contact/page": "app/(public)/contact/page.js",
+  "/(public)/certificates/page": "app/(public)/certificates/page.js",
+  "/(public)/page": "app/(public)/page.js",
+  "/(public)/gallery/page": "app/(public)/gallery/page.js",
+  "/(public)/courses/[id]/page": "app/(public)/courses/[id]/page.js",
+  "/(public)/admissions/page": "app/(public)/admissions/page.js",
+  "/(public)/courses/page": "app/(public)/courses/page.js"
+}
